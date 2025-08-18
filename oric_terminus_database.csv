@@ -1,0 +1,16 @@
+organism_id,oric_position,terminus_start,terminus_end,genome_size,notes
+citrobacter_freundii,4927710,2440067,2440067,4975286,DoriC experimental: oriC 4927710-4928082 (373bp)
+edwardsiella_tarda,3589097,1707284,1707284,3763625,DoriC experimental: oriC 3589097-3589492 (396bp)
+ecoli_bl21,3812512,1533036,1533036,4558953,DoriC experimental: oriC 3812512-3812889 (378bp)
+ecoli_cft073,4426667,1810953,1810953,5231428,DoriC experimental: oriC 4426667-4427044 (378bp)
+ecoli_k12,4410982,2090156,2090156,4641652,DoriC experimental: oriC 4410982-4411359 (378bp)
+lactobacillus_plantarum,1369,1655506,1655506,3308274,DoriC experimental: oriC 1369-1545 (177bp)
+lactobacillus_reuteri,69003,1088710,1088710,2039414,DoriC experimental: oriC 69003-69936 (934bp)
+klebsiella_pneumoniae_mgh78578,4542551,1695104,1695104,5694894,DoriC experimental: oriC 4542551-4542931 (381bp)
+mycobacterium_smegmatis_mc2155,6986087,3491982,3491982,6988209,DoriC experimental: oriC 6986087-6986599 (513 bp) - RefSeq: NC_008596 - DoriC ID: ORI60040084
+pseudomonas_aeruginosa_pa14,48405,3317229,3317229,6537648,DoriC experimental: oriC 48405-48929 (525bp)
+pantoea_ananatis,18636,2372142,2372142,4707011,DoriC experimental: oriC 18636-18866 (231bp)
+pseudomonas_aeruginosa_pao1,1,3132203,3132203,6264404,DoriC experimental: oriC 1-482 (482bp)
+pseudomonas_syringae,1,3198563,3198563,6397126,Estimated terminus position
+salmonella_lt2,4083788,1655072,1655072,4857432,DoriC experimental: oriC 4083788-4084165 (378bp)
+staphylococcus_aureus_jh9,1934,1455284,1455284,2906700,DoriC experimental: oriC 1934-2210 (277 bp) - RefSeq: NC_009487 - DoriC ID: ORI90010304

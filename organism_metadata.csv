@@ -1,0 +1,16 @@
+organism_id,species_name,common_name,ncbi_accession,taxonomy_id,genome_size,support_level,data_source,mage_validation
+citrobacter_freundii,Citrobacter freundii ATCC 8090,C. freundii ATCC8090,NC_014618,444649,4975286,high_priority,ncbi_refseq,experimentally_validated
+edwardsiella_tarda,Edwardsiella tarda ATCC 15947,E. tarda ATCC15947,NC_013508,498217,3763625,low_priority,ncbi_refseq,experimentally_validated
+ecoli_bl21,Escherichia coli BL21(DE3),E. coli BL21,NC_012971,469008,4558953,high_priority,ncbi_refseq,experimentally_validated
+ecoli_cft073,Escherichia coli CFT073,E. coli CFT073 UPEC,NC_004431,199310,5231428,high_priority,ncbi_refseq,experimentally_validated
+ecoli_k12,Escherichia coli str. K-12 substr. MG1655,E. coli K12,NC_000913,511145,4641652,high_priority,ncbi_refseq,experimentally_validated
+klebsiella_pneumoniae_mgh78578,Klebsiella pneumoniae subsp. pneumoniae MGH 78578,K. pneumoniae MGH78578,NC_009648,272620,5694894,high_priority,ncbi_refseq,experimentally_validated
+lactobacillus_plantarum,Lactobacillus plantarum WCFS1,L. plantarum WCFS1,NC_004567,220668,3308274,medium_priority,ncbi_refseq,experimentally_validated
+lactobacillus_reuteri,Lactobacillus reuteri DSM 20016,L. reuteri DSM20016,NC_009513,557433,2039414,medium_priority,ncbi_refseq,experimentally_validated
+mycobacterium_smegmatis_mc2155,Mycobacterium smegmatis str. MC2 155,M. smegmatis MC2155,NC_008596,246196,6988209,medium_priority,ncbi_refseq,experimentally_validated
+pantoea_ananatis,Pantoea ananatis LMG 20103,P. ananatis LMG20103,NC_017531,553174,4707011,medium_priority,ncbi_refseq,experimentally_validated
+pseudomonas_aeruginosa_pa14,Pseudomonas aeruginosa PA14,P. aeruginosa PA14,NC_008463,208963,6537648,high_priority,ncbi_refseq,experimentally_validated
+pseudomonas_aeruginosa_pao1,Pseudomonas aeruginosa PAO1,P. aeruginosa PAO1,NC_002516,208964,6264404,high_priority,ncbi_refseq,experimentally_validated
+pseudomonas_syringae,Pseudomonas syringae pv. tomato str. DC3000,P. syringae DC3000,NC_004578,223283,6397126,medium_priority,ncbi_refseq,experimentally_validated
+salmonella_lt2,Salmonella enterica subsp. enterica serovar Typhimurium str. LT2,Salmonella LT2,NC_003197,99287,4857432,high_priority,ncbi_refseq,experimentally_validated
+staphylococcus_aureus_jh9,Staphylococcus aureus subsp. aureus JH9,S. aureus JH9,NC_009487,359786,2906700,medium_priority,ncbi_refseq,experimentally_validated
